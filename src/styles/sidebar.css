@@ -1,0 +1,39 @@
+.sidebar-container {
+  width: 250px;
+  height: 100vh;
+  background-color: #eaeaea;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+  padding: 1rem 0;
+  position: sticky; /* Reste visible même quand on scroll */
+  top: 0;
+}
+
+.sidebar-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #3366cc;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-menu li {
+  margin-bottom: 15px;
+}
+
+.sidebar-link {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.sidebar-link:hover {
+  color: #3366cc;
+}
